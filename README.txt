@@ -1,0 +1,1 @@
+Mission Log Pure JS iPhone version\n\n외부 JavaScript/React/Babel/Tailwind/Recharts/CDN 의존성 0개.\nindex.html 하나에 앱 로직과 CSS가 포함되어 있습니다.\n기록은 localStorage에 저장되고 JSON 백업/복원이 가능합니다.\nSafari에서 배포 URL 접속 후 공유 → 홈 화면에 추가하면 앱처럼 사용할 수 있습니다.
